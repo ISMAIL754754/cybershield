@@ -8,8 +8,8 @@ basée sur **Kafka, HDFS, Spark, Spark Structured Streaming**.
 ## Équipe
 | Étudiant | Nom et prénom |
 |---|---|
-| 1 | Ismail … |
-| 2 | … |
+| 1 | Ismail Binar |
+| 2 | Ahmed ECHIHI |
 | 3 | … |
 | 4 | … |
 
